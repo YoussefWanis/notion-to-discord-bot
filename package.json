@@ -1,0 +1,40 @@
+{
+	"name": "notion-to-discord-bot",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "vite build",
+		"cf-typegen": "wrangler types",
+		"check-types": "tsc --noEmit",
+		"check:fix": "biome check --write",
+		"check": "biome check",
+		"deploy": "bun run build && wrangler deploy",
+		"dev": "vite dev",
+		"preview": "bun run build && vite preview",
+		"start": "wrangler dev",
+		"test": "vitest"
+	},
+	"cloudflare": {
+		"bindings": {
+			"DISCORD_BOT_TOKEN": {
+				"description": "Discord Developer Portal: open your application → Bot → Reset Token."
+			}
+		}
+	},
+	"dependencies": {
+		"hono": "^4.13.2"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.5.8",
+		"@cloudflare/vite-plugin": "^1.52.1",
+		"@cloudflare/vitest-pool-workers": "^0.21.3",
+		"@notionhq/client": "^5.25.2",
+		"discord-api-types": "^0.38.53",
+		"typescript": "^7.0.2",
+		"vite": "^8.2.1",
+		"vitest": "^4.1.10",
+		"wrangler": "^4.123.0"
+	},
+	"packageManager": "bun@1.3.6"
+}

@@ -1,0 +1,14 @@
+{
+	"biome.enabled": true,
+	"editor.defaultFormatter": "biomejs.biome",
+	"editor.formatOnSave": true,
+	"editor.codeActionsOnSave": {
+		"source.fixAll": "explicit",
+		"source.organizeImports.biome": "explicit"
+	},
+	"files.associations": {
+		".dev.vars": "dotenv",
+		".dev.vars.example": "dotenv"
+	},
+	"cSpell.words": ["automations", "esbuild", "naas", "notionhq", "workerd"]
+}
